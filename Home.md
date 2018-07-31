@@ -11,10 +11,10 @@ On Thursday he ate through four strawberries, But he was still hungry.
 On Friday he ate through five oranges, But he was still hungry.
 On Saturday he ate through 
 one piece of chocolate, 
-one ice-cream cone,
-one pickle,
+one ice-cream **cone**,
+one **pickle**,
 one slice of Swiss cheese,
-one slice of salami,
+one slice of **salami**,
 one lollipop,
 one piece of cherry pie,
 one sausage,
@@ -28,4 +28,4 @@ Now he wasn't hungry any more - and he wasn't a **little** caterpillar any more.
 He was a big, fat caterpillar.
 He built a **small** house called a cocoon, around himself. 
 He stayed inside for more than two weeks.
-Then he nibbled a hole in the cocoon, push his way out and ... he was a beautiful butterfly!
+Then he **nibbled** a hole in the cocoon, push his way out and ... he was a beautiful butterfly!
